@@ -76,6 +76,10 @@ Whenever Windows starts `taskmgr.exe`, `GörevYöneticisiLauncher.exe` either br
 
 ---
 
+## Screenshot
+
+![Task Manager (Gorev Yoneticisi)](screenshot.png)
+
 ## Features
 
 - **Processes:** Apps, Background, and Windows processes; heat-map shading, per-column totals, sorting, type-to-search, expandable *Service Host* and app window rows, resource values/percentages, and optional Type, Publisher, PID, Process name, and Command line columns. Right-click a process to **Suspend / Resume** it or turn on **Efficiency mode**. Both **Fewer details** and **More details** views are supported.
