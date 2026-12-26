@@ -3,6 +3,7 @@ bin/
 obj/
 release/
 *.exe
+!*-Setup.exe
 *.dll
 *.pdb
 
