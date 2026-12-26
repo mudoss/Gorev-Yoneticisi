@@ -80,6 +80,10 @@ Whenever Windows starts `taskmgr.exe`, `GörevYöneticisiLauncher.exe` either br
 
 ![Task Manager (Gorev Yoneticisi)](screenshot.png)
 
+## Download
+
+The built **`GorevYoneticisi-Setup.exe`** is included in this repository (and attached to the [latest release](https://github.com/mudoss/Gorev-Yoneticisi/releases/latest)). Run it — it needs administrator permission once — and it installs Gorev Yoneticisi with `GorevYoneticisi.exe + GorevYoneticisiLauncher.exe`.
+
 ## Features
 
 - **Processes:** Apps, Background, and Windows processes; heat-map shading, per-column totals, sorting, type-to-search, expandable *Service Host* and app window rows, resource values/percentages, and optional Type, Publisher, PID, Process name, and Command line columns. Right-click a process to **Suspend / Resume** it or turn on **Efficiency mode**. Both **Fewer details** and **More details** views are supported.
