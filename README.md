@@ -1,6 +1,6 @@
 # Gorev Yoneticisi
 
-![Screenshot](screenshot.png)
+![Preview](screenshot.png)
 
 Gorev Yoneticisi is a sleek, dark-mode Task Manager replacement for Windows.
 
@@ -15,6 +15,14 @@ Gorev Yoneticisi provides real-time system performance monitoring (CPU, memory, 
 - **⚙️ Process Management**: View running processes and terminate unresponsive apps.
 - **🌙 Dark Mode Design**: Eye-friendly modern interface.
 - **🪶 Lightweight**: Low overhead performance tracking.
+
+---
+
+## Screenshots / Previews
+
+![Preview](screenshot.png)
+
+![Preview](screenshots/performance-preview.webp)
 
 ---
 
