@@ -1,5 +1,7 @@
 # Gorev Yoneticisi
 
+![Screenshot](screenshot.png)
+
 Gorev Yoneticisi is a sleek, dark-mode Task Manager replacement for Windows.
 
 ## What It Is Used For
